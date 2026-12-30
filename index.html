@@ -1,356 +1,59 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Nike website</title>
-    <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-  <body>
-   <!-------------HEADER--------------->
-   <section id="header">
-    <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow custom-navbar ">
-        <div class="container-fluid">
-          <div class="navbar-header">
-          <a class="navbar-brand" href="#">
-            <img class=" custom-logo" src="images/NIKE LOGO.png" alt="logo" >
-            <span class="custom-highlight">NIKE </span>REACT
-        </a>
-          <button class="navbar-toggler float-end" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          </div>
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto custom-ul">
-              <li class="nav-item custom-li">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-              </li>
-              <li class="nav-item custom-li">
-                <a class="nav-link" href="#">Product</a>
-              </li>
-              <li class="nav-item custom-li">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekday | A pair for each day</title>
+<meta name="description" content="A shoe page where the calendar turns from Monday to Sunday as you scroll and the shoes change with it.">
+<link rel="icon" href="img/gold.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Weekday</a>
+  <nav aria-label="Main"><a href="#make">The week</a><a href="#menu">Shoes</a><a href="#about">Polish</a><a href="#find">Swap</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>Monday can</i></span> <span><i>wait</i></span></h1>
+  <div class="prod"><img src="img/gold.webp" alt="A black and gold trainer in front of an orange circle" width="1300" height="1202"></div>
+  <div class="say"><p>Three pairs for the office, four for the rest of your life.</p><a class="btn" href="#menu">See the shoes</a></div>
+</div></section>
 
-                <a class="nav-link" href="#">About us</a>
-              </li>
-              <li class="nav-item custom-li">
-                <a class="nav-link" href="#">Contact us</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-   </section>
-   <!----------header ends-->
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="cal"><div class="days"><i>M</i><i>T</i><i>W</i><i>T</i><i>F</i><i>S</i><i>S</i></div><div class="leaf"><b id="day">Monday</b><div class="pics"><img src="img/f1.webp" alt="" width="900" height="880"><img src="img/f3.webp" alt="" width="900" height="880"><img src="img/violet.webp" alt="" width="720" height="735"><img src="img/red.webp" alt="" width="747" height="749"></div></div></div></div>
+  <div><h2>One week</h2><ol id="steps">
+    <li><h3>Monday, the boot</h3><p>You have a meeting. The boot has seen worse.</p></li>
+    <li><h3>Wednesday, the loafer</h3><p>Half way. Nothing to tie, nothing to say.</p></li>
+    <li><h3>Friday, the violet one</h3><p>It is allowed. Someone wrote a mail about it.</p></li>
+    <li><h3>Sunday, the red one</h3><p>You could run. You will probably buy bread.</p></li>
+  </ol></div>
+</div></div></section>
 
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Shoes</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-<!-------bannner----------->
-   <section id="banner">
-    <div class="container">
-        <div class="row ">
-            <div class="col-md-6 d-flex g-2 justify-content-center align-items-center order-lg-2">
-                <div class="p-3">
-                    <img src="images/logo.png" class="img-fluid" alt="nike shoe">
-                </div>
-            </div>
-            <div class="col-md-6 d-flex g-2 justify-content-center align-items-center order-lg-2">
-            <div class="p-3">
-            <h1 class="custom-highlight">
-                NIKE REACT
-            </h1>
-            <h2>INFINITY RUN</h2>
-            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo, nulla! Lorem ipsum dolor sit amet.                
-            </p>
-            <button type="button" class="btn btn-primary">
-                <i class='bx bx-cart'> BUY NOW!
-                </i>
-            </button>
-        </div>
-            </div>
-        </div>
-    </div>
-   </section>
-
-<main class="container">
-  <section id="casual-shoes" class="mt-5">
-    <h3>CASUAL SHOES</h3>
-    <div class="row row-cols-1 row-cols-md-3 row-cols-sm-1 g-4">
-      <div class="col">
-        <div class="card h-100 shadow custom-card">
-          <img src="images/casual-img-1.png" class="card-img-top w-100" alt="...">
-          <div class="card-body">
-            <h4 class="card-title">Nike Shoe</h4>
-            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui repellat itaque aspernatur quibusdam dolorum! Sed.</p>
-          </div>
-          <div class="card-footer custom-footer">
-            <div class="float-start">
-              <h4 class="custom-highlight">$234</h4>
-          </div>
-          <div class="float-end">
-              <button type="button" class="btn btn-primary rounded-3 custom-btn"> <i class='bx bx-cart'></i> BUY NOW</button>
-          </div>
-        </div>
-      </div>
-      </div>
-      <div class="col">
-        <div class="card h-100 shadow custom-card">
-          <img src="images/casual-img-2.png" class="card-img-top w-100" alt="...">
-          <div class="card-body">
-            <h4 class="card-title">Sneakers Skate Shoe</h4>
-            <p class="card-text">Lorem ipsum dolor sit, amet mnis magnam dolores molestiae, quam natus?</p>
-          </div>
-          <div class="card-footer">
-            <div class="float-start">
-              <h4 class="custom-highlight">$234</h4>
-          </div>
-          <div class="float-end">
-              <button type="button" class="btn btn-primary rounded-3 custom-btn"> <i class='bx bx-cart'></i> BUY NOW</button>
-          </div>
-          </div>
-        </div>
-      </div>
-      <div class="col">
-        <div class="card h-100 shadow custom-card">
-          <img src="images/casual-imag-3.png" class="card-img-top w-100" alt="...">
-          <div class="card-body">
-            <h4 class="card-title">Sneakers Basketball Shoe</h4>
-            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla qui amet fugiat nostrum ut quae.</p>
-          </div>
-          <div class="card-footer">
-            <div class="float-start">
-              <h4 class="custom-highlight">$234</h4>
-          </div>
-          <div class="float-end">
-              <button type="button" class="btn btn-primary rounded-3 custom-btn"> <i class='bx bx-cart'></i> BUY NOW</button>
-          </div>
-          </div>
-        </div>
-      </div>
-    </div>
-      </div>
-    </div>
-
-  </section>
-  <section id="formal-shoes" class="mt-5">
-    <h3>FORMAL SHOES</h3>
-    <div class="row row-cols-1 row-cols-md-3 g-4">
-      <div class="col">
-        <div class="card h-100 shadow custom-card">
-          <img src="images/formal-img-1.png" class="card-img-top w-100" alt="...">
-          <div class="card-body">
-            <h4 class="card-title">Prestige High-Cut Leather</h4>
-            <p class="card-text">Lorem ipsum dolor sit amet it. Qui repellat itaque aspernatur quibusdam dolorum! Sed.</p>
-          </div>
-          <div class="card-footer custom-footer">
-            <div class="float-start">
-              <h4 class="custom-highlight">$234</h4>
-          </div>
-          <div class="float-end">
-              <button type="button" class="btn btn-primary rounded-3 custom-btn"> <i class='bx bx-cart'></i> BUY NOW</button>
-          </div>
-        </div>
-      </div>
-      </div>
-      <div class="col">
-        <div class="card h-100 shadow custom-card">
-          <img src="images/formal-img-2.png" class="card-img-top w-100" alt="...">
-          <div class="card-body">
-            <h4 class="card-title">Prestige High-Cut Leather</h4>
-            <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam omnis magnam dolores molestiae, quam natus?</p>
-          </div>
-          <div class="card-footer">
-            <div class="float-start">
-              <h4 class="custom-highlight">$234</h4>
-          </div>
-          <div class="float-end">
-              <button type="button" class="btn btn-primary rounded-3 custom-btn"> <i class='bx bx-cart'></i> BUY NOW</button>
-          </div>
-          </div>
-        </div>
-      </div>
-      <div class="col">
-        <div class="card h-100 shadow custom-card">
-          <img src="images/formal-img-3.png" class="card-img-top w-100" alt="...">
-          <div class="card-body">
-            <h4 class="card-title">Slip-On Formal Shoe</h4>
-            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla qui amet fugiat nostrum ut quae.</p>
-          </div>
-          <div class="card-footer">
-            <div class="float-start">
-              <h4 class="custom-highlight">$234</h4>
-          </div>
-          <div class="float-end">
-              <button type="button" class="btn btn-primary rounded-3 custom-btn"> <i class='bx bx-cart'></i> BUY NOW</button>
-          </div>
-          </div>
-        </div>
-      </div>
-    </div>
-      </div>
-    </div>
-  </div>
-  </section>
-
-<!-- services section -->
-<section id="services" class="mt-5">
-  <div class="row g-2 justify-content-around">
-      <div class="col-md-6 d-flex justify-content-center align-items-center order-1">
-          <div class="col">
-              <div class="card p-3 mb-3 custom-service-card" style="max-width: 540px;">
-                  <div class="row g-0">
-                      <div class="col-md-4  gy-3">
-                          <img class="mx-auto d-block custom-img-width" src="images/image 12.png" alt="...">
-                      </div>
-                      <div class="col-md-8">
-                          <div class="card-body custom-text">
-                              <h5 class="card-title">Find the Perfect Fit</h5>
-                              <p class="card-text">Everybody is different, which is why we offer styles for everybody.</p>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-              <div class="card p-3 mb-3 custom-service-card" style="max-width: 540px;">
-                  <div class="row g-0">
-                      <div class="col-md-4 gy-3">
-                          <img class="mx-auto d-block custom-img-width" src="images/image 13.png" alt="...">
-                      </div>
-                      <div class="col-md-8">
-                          <div class="card-body">
-                              <h5 class="card-title">Free Exchanges</h5>
-                              <p class="card-text">One of the many reasons you can shop with peace of mind.</p>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-              <div class="card p-3 mb-3 custom-service-card" style="max-width: 540px;">
-                  <div class="row g-0">
-                      <div class="col-md-4 gy-3">
-                          <img class="mx-auto d-block custom-img-width" src="images/image 14.png" alt="...">
-                      </div>
-                      <div class="col-md-8">
-                          <div class="card-body">
-                              <h5 class="card-title">Contact Our Seller</h5>
-                              <p class="card-text">They are here to help you. That's quite literally what we pay for them.</p>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </div>
-      <div class="col order-lg-2">
-          <img class="mx-auto d-block w-100" src="images/XMLID 1.png" alt="">
-      </div>
-  </div>
-</section>
-<!-- end services section -->
-
-<!-- subscribe section -->
-<section id="subscribe" class="mt-5 mb-5">
-  <div class="row d-flex justify-content-center align-items-center">
-      <div class="col-md-12">
-          <div class="card custom-card">
-              <div class="text-center">
-                  <h4 class="d-block mt-3 text-uppercase">Subscribe to our newsletter</h4>
-                  <div class="m-5">
-                      <div class="input-group mb-3 mt-4">
-                          <input type="text" class="form-control" placeholder="Enter your email"> <button class="btn btn-success border-rad custom-btn" type="button" id="button-addon2">Subscribe</button>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </div>
-  </div>
-</section>
-<!-- end subscribe section -->
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Two minutes on Sunday</h2><p class="rise">A cloth, a little polish, small circles. Leave them for as long as your coffee takes, then brush.</p><p class="rise">Trainers go under the tap. Never in the machine, whatever your friend says.</p></div>
+  <div class="pic2 rise"><img src="img/f2.webp" alt="A black polished slip-on shoe" width="900" height="880" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/blue.webp" alt="A dark blue trainer with a lime stripe" width="695" height="735" loading="lazy"></div>
+  <div><h2 class="rise">Wrong day?</h2><p class="rise">Swap a pair for another one within thirty days. Bring the box, or most of the box.</p><p class="rise"><a class="btn" href="#menu">Choose a pair</a></p></div>
+</div></section>
 </main>
-<footer id="footer" class="bg-light text-center text-lg-start mt-5">
-<div class="container p-4">
-  <div class="row">
-      <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
-          <h5 class="text-uppercase">Featured</h5>
-          <ul class="list-unstyled mb-0">
-              <li>
-                  <a href="#" class="text-dark">Holiday Gift Guide</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Air Force 1</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Jordan 1</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Air Max 2090</a>
-              </li>
-          </ul>
-      </div>
-      <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
-          <h5 class="text-uppercase mb-0">Shoes</h5>
-          <ul class="list-unstyled">
-              <li>
-                  <a href="#" class="text-dark text-decoration-none">All Shoes</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Jordan Shoes</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Running Shoes</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Basketball Shoes</a>
-              </li>
-          </ul>
-      </div>
-      <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
-          <h5 class="text-uppercase">Clothing</h5>
-          <ul class="list-unstyled mb-0">
-              <li>
-                  <a href="#" class="text-dark">All Clothing</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Tops &amp; T-Shirts</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Shorts</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Hoodies &amp; Pullovers</a>
-              </li>
-          </ul>
-      </div>
-      <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
-          <h5 class="text-uppercase mb-0">Soccer</h5>
-          <ul class="list-unstyled">
-              <li>
-                  <a href="#" class="text-dark">Infant &amp; Toddler Shoes</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Kids' Shoes</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Kids' Basketball Shoes</a>
-              </li>
-              <li>
-                  <a href="#" class="text-dark">Kids' Running Shoes</a>
-              </li>
-          </ul>
-      </div>
-  </div>
-</div>
-<div class="custom-footer-margin">
-  <div class="pt-3 container text-center">
-      <h6>© 2020 <span class="custom-highlight">M. Nadim</span> | All Rights Reserved</h6> 
-  </div>
-</div>
-<!-- Copyright -->
-</footer>
-
-
-
-
-
-
-
-
-    <script src="bootstrap-5.3.3-dist/js/bootstrap.min.js"></script>
-  </body>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(19.2vw,307px)"><span style="--i:0">W</span><span style="--i:1">e</span><span style="--i:2">e</span><span style="--i:3">k</span><span style="--i:4">d</span><span style="--i:5">a</span><span style="--i:6">y</span></p><div class="wrap foot"><p>Is it Friday yet?</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
